@@ -37,7 +37,6 @@ button {
 }
 .wrap{
     background: white;
-    max-width: 80%;
     margin: auto;
     border: solid black 1px;
     border-radius: 10px;
